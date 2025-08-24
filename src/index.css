@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.custom-tabs-center .Polaris-Tabs__Wrapper {
+  display: flex;
+  justify-content: center;
+}
