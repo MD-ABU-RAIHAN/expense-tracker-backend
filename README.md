@@ -1,12 +1,80 @@
-# React + Vite
+# Expense Tracker Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + Vite frontend for the Expense Tracker application.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React** - UI library
+- **Vite** - Build tool and dev server
+- **JavaScript/JSX** - Programming language
+- **CSS** - Styling
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── App.jsx              # Main app component
+├── main.jsx             # Entry point
+├── index.css            # Global styles
+├── assets/
+│   └── Icons.jsx        # Icon components
+└── components/
+    ├── Hero.jsx         # Landing page hero
+    ├── RootLayout.jsx   # Main layout wrapper
+    ├── SignInSignUp.jsx # Authentication forms
+    ├── BudgetSummary/   # Budget overview components
+    ├── contexts/        # React context providers
+    └── ExpenseManager/  # Expense management components
+```
+
+## 🛠️ Setup & Installation
+
+1. **Install dependencies:**
+
+   ```bash
+   npm install
+   ```
+
+2. **Start development server:**
+
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for production:**
+
+   ```bash
+   npm run build
+   ```
+
+4. **Preview production build:**
+   ```bash
+   npm run preview
+   ```
+
+## 🔗 Related Repositories
+
+- **Backend:** [expense-tracker-backend](https://github.com/MD-ABU-RAIHAN/expense-tracker-backend)
+
+## 🌐 Development
+
+The app runs on `http://localhost:5173` by default when using `npm run dev`.
+
+## 📝 Features
+
+- User authentication (Sign in/Sign up)
+- Expense tracking and management
+- Budget summaries and analytics
+- Responsive design
+- Modern React hooks and context API
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
+
+---
+
+Built with ❤️ using React + Vite
